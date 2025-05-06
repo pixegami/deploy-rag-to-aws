@@ -1,5 +1,4 @@
 from langchain_community.vectorstores import Chroma
-from rag_app.get_embedding_function import get_embedding_function
 
 import shutil
 import sys
@@ -31,7 +30,6 @@ def get_chroma_db():
         print(f"✅ Init ChromaDB {CHROMA_DB_INSTANCE} from {get_runtime_chroma_path()}")
 
     return CHROMA_DB_INSTANCE
-
 
 def copy_chroma_to_tmp():
     dst_chroma_path = get_runtime_chroma_path()

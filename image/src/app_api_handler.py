@@ -46,7 +46,6 @@ def submit_query_endpoint(request: SubmitQueryRequest) -> QueryModel:
         new_query.sources = query_response.sources
         new_query.is_complete = True
         new_query.put_item()
-
     return new_query
 
 
