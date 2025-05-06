@@ -2,6 +2,7 @@
 **/chroma
 env/
 .env
+aws_rag/
 
 # Some files generated for tutorial.
 original_reqs.txt
