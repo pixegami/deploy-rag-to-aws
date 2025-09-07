@@ -10,6 +10,7 @@ TABLE_NAME = os.environ.get("TABLE_NAME")
 
 
 class QueryModel(BaseModel):
+    
     query_id: str = Field(default_factory=lambda: uuid.uuid4().hex)
     create_time: int = Field(default_factory=lambda: int(time.time()))
     query_text: str
